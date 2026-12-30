@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Chile Guatemalteco",
+    "detail": "250g",
+    "price": 35,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Miel de Montaña",
+    "detail": "500ml",
+    "price": 75,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Cacao Criollo",
+    "detail": "100g",
+    "price": 45,
+    "zone": "Zona 5"
+  },
+  {
+    "name": "Chile dulce",
+    "detail": "300g",
+    "price": 55,
+    "zone": "Zona 2"
+  },
+  {
+    "name": "Aceite de Oliva",
+    "detail": "250ml",
+    "price": 65,
+    "zone": "Zona 3"
+  },
+  {
+    "name": "Queso Maya",
+    "detail": "200g",
+    "price": 85,
+    "zone": "Zona 4"
+  }
+]

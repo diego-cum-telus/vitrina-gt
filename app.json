@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "slug": "vitrina-gt",
+    "name": "Vitrina",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.diegocumtelus.vitrinagt"
+    },
+    "android": {
+      "package": "com.diegocumtelus.vitrinagt",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
